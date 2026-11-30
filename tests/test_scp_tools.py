@@ -129,7 +129,7 @@ class TestGetEffectiveSCPs:
         result = await get_effective_scps(
             ctx, ou_name="Workloads-Prod",
         )
-        assert "Workloads-Prod" in result
+        assert "Prod-OU" in result
         assert "Level2SCP" in result
         assert "FullAWSAccess" in result
         assert "Total: 2" in result

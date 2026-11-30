@@ -112,7 +112,7 @@ async def test_find_rule_no_match(neo4j):
     neo4j.query.return_value = [
         {
             "name": "other-rule",
-            "domain_name": "example.com.",
+            "domain_name": "other.internal.",
             "rule_type": "FORWARD",
             "target_ips": ["10.0.0.1"],
             "endpoint_id": "rslvr-out-123",

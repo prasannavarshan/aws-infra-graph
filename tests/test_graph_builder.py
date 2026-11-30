@@ -18,6 +18,16 @@ from src.graph.model import (
 )
 
 
+@pytest.fixture(autouse=True)
+def _no_live_sts():
+    """Keep tests offline: build() resolves the management account via STS."""
+    with patch(
+        "src.graph.builder.get_current_account_id",
+        return_value="999999999999",
+    ):
+        yield
+
+
 class FakeCollector(BaseCollector):
     """Test collector that returns fixed data."""
 
