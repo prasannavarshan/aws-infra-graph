@@ -5,7 +5,7 @@ description = "MCP server that builds a Neo4j knowledge graph of AWS infrastruct
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
-    "mcp[cli]>=1.0.0",
+    "mcp[cli]>=1.0.0,<2",
     "boto3>=1.35.0",
     "neo4j>=5.0.0",
     "pydantic>=2.0.0",
