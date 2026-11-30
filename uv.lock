@@ -77,7 +77,7 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "boto3", specifier = ">=1.35.0" },
-    { name = "mcp", extras = ["cli"], specifier = ">=1.0.0" },
+    { name = "mcp", extras = ["cli"], specifier = ">=1.0.0,<2" },
     { name = "moto", extras = ["ec2", "iam", "s3", "rds", "awslambda", "ecs", "eks", "elbv2", "route53", "sts", "organizations"], marker = "extra == 'dev'", specifier = ">=5.0.0" },
     { name = "neo4j", specifier = ">=5.0.0" },
     { name = "openapi-spec-validator", specifier = ">=0.7.2" },
